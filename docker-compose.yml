@@ -1,6 +1,6 @@
 services:
   backend:
-    image: ${BACKEND_IMAGE:-ghcr.io/mt-gc-open-soft-2025/vibemeter-backend}:${TAG:-latest}
+    image: ${BACKEND_IMAGE:-ghcr.io/sharvarikarhe/vibemeter-backend}:${TAG:-latest}
     container_name: vibemeter-backend
     labels:
       com.centurylinklabs.watchtower.enable: "true"
@@ -37,7 +37,7 @@ services:
       start_period: 15s
 
   agent-anchor:
-    image: ${AGENT_RUNTIME_IMAGE:-ghcr.io/mt-gc-open-soft-2025/wellbee-agent-runtime}:${TAG:-latest}
+    image: ${AGENT_RUNTIME_IMAGE:-ghcr.io/sharvarikarhe/wellbee-agent-runtime}:${TAG:-latest}
     container_name: wellbee-agent-anchor
     labels:
       com.centurylinklabs.watchtower.enable: "true"
@@ -59,7 +59,7 @@ services:
         condition: service_healthy
 
   agent-spark:
-    image: ${AGENT_RUNTIME_IMAGE:-ghcr.io/mt-gc-open-soft-2025/wellbee-agent-runtime}:${TAG:-latest}
+    image: ${AGENT_RUNTIME_IMAGE:-ghcr.io/sharvarikarhe/wellbee-agent-runtime}:${TAG:-latest}
     container_name: wellbee-agent-spark
     labels:
       com.centurylinklabs.watchtower.enable: "true"
@@ -81,7 +81,7 @@ services:
         condition: service_healthy
 
   agent-sage:
-    image: ${AGENT_RUNTIME_IMAGE:-ghcr.io/mt-gc-open-soft-2025/wellbee-agent-runtime}:${TAG:-latest}
+    image: ${AGENT_RUNTIME_IMAGE:-ghcr.io/sharvarikarhe/wellbee-agent-runtime}:${TAG:-latest}
     container_name: wellbee-agent-sage
     labels:
       com.centurylinklabs.watchtower.enable: "true"
@@ -103,7 +103,7 @@ services:
         condition: service_healthy
 
   frontend:
-    image: ${FRONTEND_IMAGE:-ghcr.io/mt-gc-open-soft-2025/vibemeter-frontend}:${TAG:-latest}
+    image: ${FRONTEND_IMAGE:-ghcr.io/sharvarikarhe/vibemeter-frontend}:${TAG:-latest}
     container_name: vibemeter-frontend
     labels:
       com.centurylinklabs.watchtower.enable: "true"

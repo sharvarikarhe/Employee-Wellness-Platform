@@ -14,9 +14,9 @@ permissions:
 
 env:
   REGISTRY: ghcr.io
-  BACKEND_IMAGE: ghcr.io/mt-gc-open-soft-2025/vibemeter-backend
-  FRONTEND_IMAGE: ghcr.io/mt-gc-open-soft-2025/vibemeter-frontend
-  AGENT_RUNTIME_IMAGE: ghcr.io/mt-gc-open-soft-2025/wellbee-agent-runtime
+  BACKEND_IMAGE: ghcr.io/${{ github.repository_owner }}/vibemeter-backend
+  FRONTEND_IMAGE: ghcr.io/${{ github.repository_owner }}/vibemeter-frontend
+  AGENT_RUNTIME_IMAGE: ghcr.io/${{ github.repository_owner }}/wellbee-agent-runtime
 
 jobs:
   changes:
