@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 213 60% 97%;
+    --foreground: 230 25% 18%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 230 25% 18%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 230 25% 18%;
+
+    --primary: 263 76% 51%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 213 60% 94%;
+    --secondary-foreground: 263 76% 51%;
+
+    --muted: 213 40% 94%;
+    --muted-foreground: 230 10% 46%;
+
+    --accent: 263 40% 95%;
+    --accent-foreground: 263 76% 41%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 213 30% 89%;
+    --input: 213 30% 89%;
+    --ring: 263 76% 51%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 230 25% 18%;
+    --sidebar-primary: 263 76% 51%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 263 40% 95%;
+    --sidebar-accent-foreground: 263 76% 41%;
+    --sidebar-border: 213 30% 91%;
+    --sidebar-ring: 263 76% 51%;
+
+    --chart-1: 263 76% 51%;
+    --chart-2: 142 71% 45%;
+    --chart-3: 38 92% 50%;
+    --chart-4: 199 89% 48%;
+    --chart-5: 340 75% 55%;
+  }
+
+  .dark {
+    --background: 230 25% 9%;
+    --foreground: 213 60% 95%;
+
+    --card: 230 25% 12%;
+    --card-foreground: 213 60% 95%;
+
+    --popover: 230 25% 12%;
+    --popover-foreground: 213 60% 95%;
+
+    --primary: 263 76% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 230 20% 18%;
+    --secondary-foreground: 263 60% 75%;
+
+    --muted: 230 20% 18%;
+    --muted-foreground: 213 20% 60%;
+
+    --accent: 263 30% 20%;
+    --accent-foreground: 263 60% 75%;
+
+    --destructive: 0 62% 40%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 60% 40%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 80% 45%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 230 20% 20%;
+    --input: 230 20% 20%;
+    --ring: 263 76% 60%;
+
+    --sidebar-background: 230 25% 10%;
+    --sidebar-foreground: 213 60% 95%;
+    --sidebar-primary: 263 76% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 263 30% 18%;
+    --sidebar-accent-foreground: 263 60% 75%;
+    --sidebar-border: 230 20% 18%;
+    --sidebar-ring: 263 76% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Quicksand', sans-serif;
+  }
+}
