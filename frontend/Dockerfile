@@ -1,5 +1,5 @@
 # Stage 1: Build with Bun
-FROM oven/bun:1-alpine AS build
+FROM oven/bun:1 AS build
 WORKDIR /app
 
 # Install dependencies first (better layer caching)
